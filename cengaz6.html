@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cengaz Meat Supply</title>
+  <style>
+    /* ---- Minimal styles (keeps your colorful look) ---- */
+    body { font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; margin:0; background:#fafafa; color:#222; }
+    nav { background:#b22222; padding:12px 20px; position:sticky; top:0; z-index:1000; display:flex; align-items:center; justify-content:space-between; }
+    nav h2 { color:#fff; margin:0; }
+    nav ul { list-style:none; display:flex; gap:16px; margin:0; padding:0; }
+    nav a { color:#fff; text-decoration:none; font-weight:bold; }
+    header { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092") center/cover; color:#fff; padding:90px 20px; text-align:center; }
+    header h1{ font-size:2.6rem; margin:0 0 8px; text-transform:uppercase;}
+    .hero-btn{ background:#ff9800; color:#fff; padding:12px 28px; border-radius:28px; text-decoration:none; font-weight:700; display:inline-block;}
+    main{ max-width:1100px; margin:20px auto; padding:0 16px;}
+    section{ margin:36px 0; text-align:center; }
+    h2{ color:#b22222; display:inline-block; padding-bottom:6px; border-bottom:3px solid #b22222; margin-bottom:18px; }
+    .gallery-grid{ display:grid; gap:20px; grid-template-columns: repeat(auto-fit, minmax(220px,1fr)); }
+    .product{ background:#fff; border-radius:10px; padding:12px; box-shadow:0 3px 10px rgba(0,0,0,0.12); }
+    .product img{ width:100%; height:180px; object-fit:cover; border-radius:8px; }
+    .product p{ margin:10px 0 0; font-weight:700; color:#b22222; }
+    .btn{ display:inline-block; padding:10px 18px; border-radius:24px; color:#fff; text-decoration:none; font-weight:700; margin:8px; }
+    .call-btn{ background:#b22222; } .wa-btn{ background:#25D366; } .map-btn{ background:#ff9800; }
+    /* Comments & chat UI */
+    .comments, .contact { background: linear-gradient(135deg,#fff,#ffecec); padding:18px; border-radius:12px; box-shadow:0 4px 12px rgba(0,0,0,0.08); }
+    .comments form input, .comments form textarea { width:100%; padding:10px; margin-top:8px; border-radius:8px; border:1px solid #ccc; }
+    .comments button { background:#b22222; color:#fff; padding:10px 18px; border-radius:8px; border:none; cursor:pointer; }
+    #comment-list .comment-item { background:#fff3f3; padding:10px; border-radius:8px; margin-top:8px; }
+    /* Chat widget */
+    #chat-widget { position:fixed; right:20px; bottom:20px; background:#b22222; color:#fff; padding:12px 16px; border-radius:50px; cursor:pointer; font-weight:700; z-index:9999; }
+    #chat-box { display:none; position:fixed; right:20px; bottom:80px; width:320px; max-width:90%; background:#fff; border-radius:8px; box-shadow:0 6px 20px rgba(0,0,0,0.2); overflow:hidden; z-index:9999; }
+    #chat-box header{ background:#b22222; color:#fff; padding:10px; font-weight:700; }
+    #chat-messages{ height:220px; overflow:auto; padding:10px; }
+    .chat-msg{ padding:6px 10px; background:#f1f1f1; border-radius:8px; margin:6px 0; }
+    .chat-msg.me { background:#dcf8c6; align-self:flex-end; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <h2>Cengaz Meat Supply</h2>
+    <ul>
+      <li><a href="#products">Products</a></li>
+      <li><a href="#offers">Offers</a></li>
+      <li><a href="#hours">Hours</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="#comments">Comments</a></li>
+    </ul>
+  </nav>
+
+  <header>
+    <h1>Cengaz Meat Supply</h1>
+    <p>Fresh, Affordable & Quality Meat Every Day</p>
+    <a class="hero-btn" href="#contact">📞 Order Now</a>
+  </header>
+
+  <main>
+    <!-- Products -->
+    <section id="products">
+      <h2>Our Products & Prices</h2>
+      <div class="gallery-grid">
+        <div class="product">
+          <img src="image/beef.jpg" alt="Beef image">
+          <p>Beef - KSH 550/kg</p>
+        </div>
+        <div class="product"><img src="image/goat.jpg" alt=""><p>goat - KSh 650/kg</p></div>
+        <div class="product"><img src="image/chicken.jpg" alt=""><p>chicken - KSh 400/kg</p></div>
+        <div class="product"><img src="image/fish.jpg" alt=""><p>Fish - KSh 650/kg</p></div>
+      </div>
+    </section>
+
+    <!-- Offers -->
+    <section id="offers">
+      <h2>🔥 Today’s Special Offers</h2>
+      <div class="comments" style="text-align:left; display:inline-block; max-width:800px;">
+        <ul>
+          <li>Buy 2kg Beef, Get 200g FREE</li>
+          <li>Chicken Wednesday – 10% OFF all chicken orders</li>
+          <li>Weekend Deal – Goat Meat KSh 700/kg</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Hours -->
+    <section id="hours">
+      <h2>🕒 Opening Hours</h2>
+      <div style="display:inline-block; background:#e6ffe6; padding:18px; border-radius:12px;">
+        <p>Mon-Fri: 7:00 AM - 8:00 PM</p>
+        <p>Sat: 7:00 AM - 9:00 PM</p>
+        <p>Sun: 8:00 AM - 6:00 PM</p>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials">
+      <h2>💬 Testimonials</h2>
+      <div style="display:grid; gap:12px; grid-template-columns:repeat(auto-fit,minmax(220px,1fr));">
+        <div style="background:#fff;padding:12px;border-radius:8px;">“Best butchery in town!” – Mary W.</div>
+        <div style="background:#fff;padding:12px;border-radius:8px;">“Great prices and quick service.” – John K.</div>
+        <div style="background:#fff;padding:12px;border-radius:8px;">“Their goat meat is amazing!” – Peter M.</div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="contact">
+      <h2>📞 Contact Us</h2>
+      <p><strong>Phone:</strong> +254 722448459</p>
+      <p><strong>Email:</strong> cengazmeatsupply@gmail.com</p>
+      <a class="btn call-btn" href="tel:+254722448459">📞 Call Now</a>
+      <a class="btn wa-btn" href="https://wa.me/254722448459?text=Hello%20Cengaz%20Meat%20Supply,%20I%20would%20like%20to%20place%20an%20order." target="_blank">💬 WhatsApp</a>
+      <a class="btn map-btn" href="https://www.google.com/maps?q=Cengaz+Meat+Supply" target="_blank">📍 Find Us</a>
+    </section>
+
+    <!-- Comments (persisted to Firestore) -->
+    <section id="comments" class="comments">
+      <h2>📝 Customer Comments</h2>
+      <form id="comment-form">
+        <input id="cname" placeholder="Your name" required /><br />
+        <input id="cemail" type="email" placeholder="Your email (optional)" /><br />
+        <textarea id="cmessage" rows="4" placeholder="Write your comment..." required></textarea><br />
+        <button type="submit">Submit Comment</button>
+      </form>
+
+      <div id="comment-list" style="margin-top:16px;"></div>
+    </section>
+  </main>
+
+  <footer style="background:linear-gradient(90deg,#333,#111); color:#fff; text-align:center; padding:20px;">
+    &copy; 2025 Cengaz Meat Supply | Freshness You Can Trust
+    <br/>
+    <a style="color:#ff9800;" href="tel:+254722448459">Call</a> |
+    <a style="color:#ff9800;" href="https://wa.me/254722448459" target="_blank">WhatsApp</a> |
+    <a style="color:#ff9800;" href="https://www.google.com/maps?q=Cengaz+Meat+Supply" target="_blank">Map</a>
+  </footer>
+
+  <!-- Chat widget -->
+  <div id="chat-widget">💬 Chat</div>
+  <div id="chat-box">
+    <header>Chat with Cengaz</header>
+    <div id="chat-messages"></div>
+    <div style="display:flex; gap:8px; padding:8px;">
+      <input id="chat-input" placeholder="Type message..." style="flex:1; padding:8px; border-radius:6px; border:1px solid #ccc;">
+      <button id="chat-send" style="background:#25D366; border:none; color:white; padding:8px 12px; border-radius:6px;">Send</button>
+    </div>
+  </div>
+
+  <!-- Firebase SDKs (modular v9) -->
+  <script type="module">
+    // 1) Install your Firebase config below (from Firebase console -> Add app -> SDK config)
+    // Replace the placeholder object with the config you copied from Firebase.
+    const firebaseConfig = {
+      apiKey: "YOUR_API_KEY",
+      authDomain: "YOUR_AUTH_DOMAIN",
+      projectId: "YOUR_PROJECT_ID",
+      storageBucket: "YOUR_STORAGE_BUCKET",
+      messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
+      appId: "YOUR_APP_ID"
+    };
+
+    // 2) Import Firebase modules (CDN modular)
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/9.22.2/firebase-app.js";
+    import {
+      getFirestore, collection, addDoc, query, orderBy, onSnapshot, serverTimestamp
+    } from "https://www.gstatic.com/firebasejs/9.22.2/firebase-firestore.js";
+    import {
+      getAuth, signInAnonymously, onAuthStateChanged
+    } from "https://www.gstatic.com/firebasejs/9.22.2/firebase-auth.js";
+
+    // 3) Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+    const auth = getAuth(app);
+
+    // 4) Sign in anonymously (so we can track who posted if needed). Optional but recommended.
+    signInAnonymously(auth).catch(err => {
+      console.error("Anonymous sign-in failed:", err);
+    });
+
+    onAuthStateChanged(auth, user => {
+      if (user) {
+        console.log("Firebase auth ready. UID:", user.uid);
+      }
+    });
+
+    // ---------- COMMENTS: submit & realtime list ----------
+    const commentForm = document.getElementById("comment-form");
+    const commentList = document.getElementById("comment-list");
+
+    commentForm.addEventListener("submit", async (e) => {
+      e.preventDefault();
+      const name = document.getElementById("cname").value.trim();
+      const email = document.getElementById("cemail").value.trim();
+      const message = document.getElementById("cmessage").value.trim();
+      if (!name || !message) return alert("Please enter name and comment.");
+
+      try {
+        await addDoc(collection(db, "comments"), {
+          name,
+          email: email || null,
+          message,
+          createdAt: serverTimestamp()
+        });
+        commentForm.reset();
+      } catch (err) {
+        console.error("Error saving comment:", err);
+        alert("Failed to save comment. See console.");
+      }
+    });
+
+    // Realtime listener for comments (orders newest first)
+    const commentsQuery = query(collection(db, "comments"), orderBy("createdAt", "desc"));
+    onSnapshot(commentsQuery, snapshot => {
+      commentList.innerHTML = "";
+      snapshot.forEach(doc => {
+        const data = doc.data();
+        const item = document.createElement("div");
+        item.className = "comment-item";
+        const when = data.createdAt && data.createdAt.toDate ? data.createdAt.toDate().toLocaleString() : "";
+        item.innerHTML = `<strong>${escapeHtml(data.name)}</strong> ${when ? `<small style="color:#666"> • ${when}</small>` : ""}<p>${escapeHtml(data.message)}</p>`;
+        commentList.appendChild(item);
+      });
+    });
+
+    // ---------- CHAT: realtime messages ----------
+    const chatWidget = document.getElementById("chat-widget");
+    const chatBox = document.getElementById("chat-box");
+    const chatMessages = document.getElementById("chat-messages");
+    const chatInput = document.getElementById("chat-input");
+    const chatSend = document.getElementById("chat-send");
+
+    chatWidget.addEventListener("click", () => {
+      chatBox.style.display = chatBox.style.display === "block" ? "none" : "block";
+    });
+
+    // Add message to firestore (collection: 'chats')
+    async function sendChatMessage(text) {
+      if (!text) return;
+      try {
+        await addDoc(collection(db, "chats"), {
+          text: text,
+          source: "visitor",
+          createdAt: serverTimestamp()
+        });
+      } catch (err) {
+        console.error("Failed to send chat message:", err);
+      }
+    }
+
+    chatSend.addEventListener("click", () => {
+      const txt = chatInput.value.trim();
+      if (!txt) return;
+      sendChatMessage(txt);
+      chatInput.value = "";
+    });
+
+    chatInput.addEventListener("keydown", (e) => {
+      if (e.key === "Enter" && !e.shiftKey) { e.preventDefault(); chatSend.click(); }
+    });
+
+    // realtime listener for chat messages (ordered by createdAt)
+    const chatsQuery = query(collection(db, "chats"), orderBy("createdAt", "asc"));
+    onSnapshot(chatsQuery, snapshot => {
+      chatMessages.innerHTML = "";
+      snapshot.forEach(doc => {
+        const m = doc.data();
+        const div = document.createElement("div");
+        div.className = "chat-msg" + (m.source === "visitor" ? " me" : "");
+        div.textContent = (m.source === "visitor" ? "You: " : "Cengaz: ") + m.text;
+        chatMessages.appendChild(div);
+      });
+      chatMessages.scrollTop = chatMessages.scrollHeight;
+    });
+
+    // Utility: simple escaping to avoid injection when inserting into innerHTML
+    function escapeHtml(text) {
+      if (!text) return "";
+      return text.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;")
+                 .replace(/"/g, "&quot;").replace(/'/g, "&#039;");
+    }
+
+    // OPTIONAL: Admin quick-reply demo (not secure) - can be implemented later via admin page or Cloud Functions
+    // You (the owner) can also open Firebase Console > Firestore > add documents to 'chats' with source='owner' to reply.
+
+  </script>
+</body>
+</html>
